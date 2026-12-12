@@ -14,9 +14,9 @@ Physics Dropper 2 is a rewrite of [Physics Dropper](https://github.com/Ladypoly/
 
 | System | File |
 |---|---|
-| Windows x64 | `physics_dropper2_lite-2.0.1-windows_x64.zip` |
-| Linux x64 | `physics_dropper2_lite-2.0.1-linux_x64.zip` |
-| macOS, Apple Silicon | `physics_dropper2_lite-2.0.1-macos_arm64.zip` |
+| Windows x64 | `physics_dropper2_lite-2.0.2-windows_x64.zip` |
+| Linux x64 | `physics_dropper2_lite-2.0.2-linux_x64.zip` |
+| macOS, Apple Silicon | `physics_dropper2_lite-2.0.2-macos_arm64.zip` |
 
 Install: drag the zip into Blender, or **Edit → Preferences → Get Extensions → ⌄ → Install from Disk**. The panel is in the 3D View sidebar (N), **PhyDrop 2** tab.
 
